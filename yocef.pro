@@ -12,12 +12,14 @@ SOURCES += \
     connection.cpp \
     main.cpp \
     mainwindow.cpp \
-    addtaskdialog.cpp
+    addtaskdialog.cpp \
+    logindialog.cpp
 
 HEADERS += \
     connection.h \
     mainwindow.h \
-    addtaskdialog.h
+    addtaskdialog.h \
+    logindialog.h
 
 FORMS += \
     mainwindow.ui \

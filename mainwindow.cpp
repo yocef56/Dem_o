@@ -4,6 +4,8 @@
 #include "ui_mainwindow.h"
 #include <QDate>
 #include <QDebug>
+#include <QMap>
+#include <QStringList>
 #include <QPixmap>
 #include <cmath>
 #include <QInputDialog>
