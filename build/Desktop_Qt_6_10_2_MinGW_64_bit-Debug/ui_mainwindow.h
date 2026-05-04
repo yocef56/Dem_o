@@ -43,7 +43,7 @@ public:
     QFrame *Header;
     QWidget *verticalLayoutWidget;
     QVBoxLayout *verticalLayout;
-    QTextEdit *textEdit_3;
+    QLabel *pieChartLabel;
     QHBoxLayout *horizontalLayout_3;
     QPushButton *pushButton_3;
     QPushButton *pushButton_2;
@@ -57,6 +57,8 @@ public:
     QLineEdit *searchLineEdit;
     QListWidget *listWidget;
     QPushButton *pushButton_5;
+    QPushButton *pushButton_6;
+    QListWidget *listWidget_2;
     QMenuBar *menubar;
     QStatusBar *statusbar;
 
@@ -77,7 +79,7 @@ public:
         wholething->setObjectName("wholething");
         sidebar = new QWidget(wholething);
         sidebar->setObjectName("sidebar");
-        sidebar->setGeometry(QRect(0, 0, 241, 531));
+        sidebar->setGeometry(QRect(0, 0, 211, 531));
         sidebar->setStyleSheet(QString::fromUtf8("background-color: #AC9362;"));
         sidebarr = new QVBoxLayout(sidebar);
         sidebarr->setObjectName("sidebarr");
@@ -163,24 +165,23 @@ public:
 
         Header = new QFrame(wholething);
         Header->setObjectName("Header");
-        Header->setGeometry(QRect(240, 0, 841, 531));
+        Header->setGeometry(QRect(210, 0, 941, 531));
         Header->setStyleSheet(QString::fromUtf8("background-color: #F5F5F5;\n"
 "border-bottom: 450px solid #DDD;"));
         Header->setFrameShape(QFrame::Shape::StyledPanel);
         Header->setFrameShadow(QFrame::Shadow::Raised);
         verticalLayoutWidget = new QWidget(Header);
         verticalLayoutWidget->setObjectName("verticalLayoutWidget");
-        verticalLayoutWidget->setGeometry(QRect(20, 200, 378, 300));
+        verticalLayoutWidget->setGeometry(QRect(20, 200, 401, 300));
         verticalLayout = new QVBoxLayout(verticalLayoutWidget);
         verticalLayout->setObjectName("verticalLayout");
         verticalLayout->setContentsMargins(0, 0, 0, 0);
-        textEdit_3 = new QTextEdit(verticalLayoutWidget);
-        textEdit_3->setObjectName("textEdit_3");
-        textEdit_3->setStyleSheet(QString::fromUtf8("font-size: 22px;\n"
-"font-weight: bold;\n"
-"color: #444;"));
+        pieChartLabel = new QLabel(verticalLayoutWidget);
+        pieChartLabel->setObjectName("pieChartLabel");
+        pieChartLabel->setStyleSheet(QString::fromUtf8("background-color: white; border: 1px solid #CCC; border-radius: 4px;"));
+        pieChartLabel->setAlignment(Qt::AlignmentFlag::AlignCenter);
 
-        verticalLayout->addWidget(textEdit_3);
+        verticalLayout->addWidget(pieChartLabel);
 
         horizontalLayout_3 = new QHBoxLayout();
         horizontalLayout_3->setSpacing(9);
@@ -306,7 +307,7 @@ public:
 
         widget = new QWidget(Header);
         widget->setObjectName("widget");
-        widget->setGeometry(QRect(460, 200, 291, 241));
+        widget->setGeometry(QRect(520, 200, 291, 241));
         widget->setStyleSheet(QString::fromUtf8("background-color: white;\n"
 "border: 1px solid #DDD;\n"
 "border-radius: 8px;"));
@@ -317,10 +318,10 @@ public:
         pieLabel->setAlignment(Qt::AlignmentFlag::AlignCenter);
         textEdit_6 = new QTextEdit(Header);
         textEdit_6->setObjectName("textEdit_6");
-        textEdit_6->setGeometry(QRect(90, 0, 651, 71));
+        textEdit_6->setGeometry(QRect(90, 0, 651, 61));
         searchLineEdit = new QLineEdit(Header);
         searchLineEdit->setObjectName("searchLineEdit");
-        searchLineEdit->setGeometry(QRect(480, 470, 256, 41));
+        searchLineEdit->setGeometry(QRect(550, 470, 221, 41));
         searchLineEdit->setStyleSheet(QString::fromUtf8("font-size: 16px;\n"
 "padding: 5px;\n"
 "background-color: white;\n"
@@ -329,10 +330,10 @@ public:
 "color: #333;"));
         listWidget = new QListWidget(Header);
         listWidget->setObjectName("listWidget");
-        listWidget->setGeometry(QRect(20, 90, 256, 101));
+        listWidget->setGeometry(QRect(20, 70, 201, 121));
         pushButton_5 = new QPushButton(Header);
         pushButton_5->setObjectName("pushButton_5");
-        pushButton_5->setGeometry(QRect(750, 470, 71, 511));
+        pushButton_5->setGeometry(QRect(780, 470, 71, 45));
         pushButton_5->setStyleSheet(QString::fromUtf8("QPushButton {\n"
 "    background-color: #786E45;\n"
 "    color: white;\n"
@@ -349,6 +350,28 @@ public:
 "    background-color: #FF9800;\n"
 "}\n"
 ""));
+        pushButton_6 = new QPushButton(Header);
+        pushButton_6->setObjectName("pushButton_6");
+        pushButton_6->setGeometry(QRect(460, 470, 81, 45));
+        pushButton_6->setStyleSheet(QString::fromUtf8("QPushButton {\n"
+"    background-color: #786E45;\n"
+"    color: white;\n"
+"    font-size: 15px;\n"
+"    padding: 12px;\n"
+"    text-align: left;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #473920;\n"
+"}\n"
+"\n"
+"QPushButton:checked {\n"
+"    background-color: #FF9800;\n"
+"}\n"
+""));
+        listWidget_2 = new QListWidget(Header);
+        listWidget_2->setObjectName("listWidget_2");
+        listWidget_2->setGeometry(QRect(230, 70, 191, 121));
 
         horizontalLayout->addWidget(wholething);
 
@@ -373,11 +396,12 @@ public:
         button2->setText(QCoreApplication::translate("MainWindow", "RESOURCES", nullptr));
         button3->setText(QCoreApplication::translate("MainWindow", "CLIENT", nullptr));
         button4->setText(QCoreApplication::translate("MainWindow", "TASK MANAGER", nullptr));
+        pieChartLabel->setText(QString());
         pushButton_3->setText(QCoreApplication::translate("MainWindow", "Add", nullptr));
         pushButton_2->setText(QCoreApplication::translate("MainWindow", "Modify", nullptr));
         pushButton->setText(QCoreApplication::translate("MainWindow", "Delete", nullptr));
         pushButton_4->setText(QCoreApplication::translate("MainWindow", "Sort", nullptr));
-        btnLogTime->setText(QCoreApplication::translate("MainWindow", "Log Time", nullptr));
+        btnLogTime->setText(QCoreApplication::translate("MainWindow", "Worker", nullptr));
         pieLabel->setText(QCoreApplication::translate("MainWindow", "TextLabel", nullptr));
         textEdit_6->setHtml(QCoreApplication::translate("MainWindow", "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
 "<html><head><meta name=\"qrichtext\" content=\"1\" /><meta charset=\"utf-8\" /><style type=\"text/css\">\n"
@@ -389,6 +413,7 @@ public:
 "<p align=\"center\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:20pt; color:#625838;\">Smart Carpentry Workshop Management</span></p></body></html>", nullptr));
         searchLineEdit->setPlaceholderText(QCoreApplication::translate("MainWindow", "Search tasks...", nullptr));
         pushButton_5->setText(QCoreApplication::translate("MainWindow", " PDF", nullptr));
+        pushButton_6->setText(QCoreApplication::translate("MainWindow", "History", nullptr));
     } // retranslateUi
 
 };

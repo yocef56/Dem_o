@@ -19,7 +19,6 @@
 #include <QtWidgets/QFormLayout>
 #include <QtWidgets/QLabel>
 #include <QtWidgets/QLineEdit>
-#include <QtWidgets/QSpinBox>
 #include <QtWidgets/QTextEdit>
 #include <QtWidgets/QVBoxLayout>
 
@@ -33,7 +32,7 @@ public:
     QLabel *label;
     QLineEdit *taskNameEdit;
     QLabel *label_2;
-    QSpinBox *workerIdSpinBox;
+    QComboBox *workerComboBox;
     QLabel *label_3;
     QDateEdit *startDateEdit;
     QLabel *label_4;
@@ -68,12 +67,10 @@ public:
 
         formLayout->setWidget(1, QFormLayout::ItemRole::LabelRole, label_2);
 
-        workerIdSpinBox = new QSpinBox(AddTaskDialog);
-        workerIdSpinBox->setObjectName("workerIdSpinBox");
-        workerIdSpinBox->setMinimum(1);
-        workerIdSpinBox->setMaximum(999999);
+        workerComboBox = new QComboBox(AddTaskDialog);
+        workerComboBox->setObjectName("workerComboBox");
 
-        formLayout->setWidget(1, QFormLayout::ItemRole::FieldRole, workerIdSpinBox);
+        formLayout->setWidget(1, QFormLayout::ItemRole::FieldRole, workerComboBox);
 
         label_3 = new QLabel(AddTaskDialog);
         label_3->setObjectName("label_3");

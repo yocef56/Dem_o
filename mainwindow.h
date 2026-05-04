@@ -8,6 +8,8 @@
 #include <QPainter>
 #include <QPdfWriter>
 #include <QString>
+#include <QDateTime>
+#include <QMap>
 
 
 class QSqlTableModel;
@@ -39,6 +41,8 @@ public:
   void displayTasks();
   void refreshSmartWidget();
   void checkUpcomingDeadlines();
+  void drawDatePieChart();
+  void autoCompleteTasks();
 
 private slots:
   void on_pushButton_3_clicked(); // Add Button
@@ -54,12 +58,14 @@ private slots:
   void on_btnExportPDF_clicked();
 
   void on_pushButton_5_clicked();
+  void on_pushButton_6_clicked();
 
 private:
   Ui::MainWindow *ui;
   QSqlTableModel *taskModel;
   QTableView *tableView;
-  void sortByDate(bool ascending);
+  void sortByName(bool ascending);
   void exportTasksToPDF();
+  QMap<int, QDateTime> m_activeTimers;
 };
 #endif // MAINWINDOW_H

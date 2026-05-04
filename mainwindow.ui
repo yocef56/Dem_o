@@ -31,7 +31,7 @@
          <rect>
           <x>0</x>
           <y>0</y>
-          <width>241</width>
+          <width>211</width>
           <height>531</height>
          </rect>
         </property>
@@ -140,9 +140,9 @@ QPushButton:checked {
        <widget class="QFrame" name="Header">
         <property name="geometry">
          <rect>
-          <x>240</x>
+          <x>210</x>
           <y>0</y>
-          <width>841</width>
+          <width>941</width>
           <height>531</height>
          </rect>
         </property>
@@ -161,17 +161,21 @@ border-bottom: 450px solid #DDD;</string>
           <rect>
            <x>20</x>
            <y>200</y>
-           <width>378</width>
+           <width>401</width>
            <height>300</height>
           </rect>
          </property>
          <layout class="QVBoxLayout" name="verticalLayout">
           <item>
-           <widget class="QTextEdit" name="textEdit_3">
+           <widget class="QLabel" name="pieChartLabel">
             <property name="styleSheet">
-             <string notr="true">font-size: 22px;
-font-weight: bold;
-color: #444;</string>
+             <string notr="true">background-color: white; border: 1px solid #CCC; border-radius: 4px;</string>
+            </property>
+            <property name="text">
+             <string/>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignmentFlag::AlignCenter</set>
             </property>
            </widget>
           </item>
@@ -302,7 +306,7 @@ QPushButton:checked {
 }</string>
               </property>
               <property name="text">
-               <string>Log Time</string>
+               <string>Worker</string>
               </property>
              </widget>
             </item>
@@ -325,7 +329,7 @@ padding: 5px;</string>
         <widget class="QWidget" name="widget" native="true">
          <property name="geometry">
           <rect>
-           <x>460</x>
+           <x>520</x>
            <y>200</y>
            <width>291</width>
            <height>241</height>
@@ -362,7 +366,7 @@ border-radius: 8px;</string>
            <x>90</x>
            <y>0</y>
            <width>651</width>
-           <height>71</height>
+           <height>61</height>
           </rect>
          </property>
          <property name="html">
@@ -379,9 +383,9 @@ li.checked::marker { content: &quot;\2612&quot;; }
         <widget class="QLineEdit" name="searchLineEdit">
          <property name="geometry">
           <rect>
-           <x>480</x>
+           <x>550</x>
            <y>470</y>
-           <width>256</width>
+           <width>221</width>
            <height>41</height>
           </rect>
          </property>
@@ -401,19 +405,19 @@ color: #333;</string>
          <property name="geometry">
           <rect>
            <x>20</x>
-           <y>90</y>
-           <width>256</width>
-           <height>101</height>
+           <y>70</y>
+           <width>201</width>
+           <height>121</height>
           </rect>
          </property>
         </widget>
         <widget class="QPushButton" name="pushButton_5">
          <property name="geometry">
           <rect>
-           <x>750</x>
+           <x>780</x>
            <y>470</y>
            <width>71</width>
-           <height>511</height>
+           <height>45</height>
           </rect>
          </property>
          <property name="styleSheet">
@@ -436,6 +440,47 @@ QPushButton:checked {
          </property>
          <property name="text">
           <string> PDF</string>
+         </property>
+        </widget>
+        <widget class="QPushButton" name="pushButton_6">
+         <property name="geometry">
+          <rect>
+           <x>460</x>
+           <y>470</y>
+           <width>81</width>
+           <height>45</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background-color: #786E45;
+    color: white;
+    font-size: 15px;
+    padding: 12px;
+    text-align: left;
+}
+
+QPushButton:hover {
+    background-color: #473920;
+}
+
+QPushButton:checked {
+    background-color: #FF9800;
+}
+</string>
+         </property>
+         <property name="text">
+          <string>History</string>
+         </property>
+        </widget>
+        <widget class="QListWidget" name="listWidget_2">
+         <property name="geometry">
+          <rect>
+           <x>230</x>
+           <y>70</y>
+           <width>191</width>
+           <height>121</height>
+          </rect>
          </property>
         </widget>
        </widget>
