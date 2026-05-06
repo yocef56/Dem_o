@@ -2,6 +2,7 @@
 #include "addtaskdialog.h"
 #include "connection.h"
 #include "ui_mainwindow.h"
+#include "clientmanager.h"
 #include <QDate>
 #include <QDebug>
 #include <QPixmap>
@@ -15,9 +16,14 @@
 #include <QVBoxLayout>
 
 MainWindow::MainWindow(QWidget *parent)
-    : QMainWindow(parent), ui(new Ui::MainWindow), taskModel(nullptr),
+    : QMainWindow(parent), ui(new Ui::MainWindow), m_clientManager(nullptr), taskModel(nullptr),
       tableView(nullptr) {
   ui->setupUi(this);
+
+  m_clientManager = new ClientManager(ui->wholething);
+  // Corrected geometry to fit the window exactly (Total 1089 - Sidebar 211 = 878)
+  m_clientManager->setGeometry(211, 0, 878, 531);
+  m_clientManager->hide();
 
   ui->pieChartLabel->setMaximumHeight(
       160); // Prevents it from pushing buttons off the screen
@@ -288,10 +294,10 @@ void MainWindow::refreshSmartWidget() {
   }
 
   QString statsText =
-      QString("📊 <font color='#625838'><b>Workshop Stats</b></font><br><br>"
-              "📋 Total Tasks: %1<br>"
-              "✅ Completed: %2<br>"
-              "⏳ Awareness: %3<br><br>"
+      QString("<font color='#625838'><b>Workshop Stats</b></font><br><br>"
+              "Total Tasks: %1<br>"
+              "Completed: %2<br>"
+              "Awareness: %3<br><br>"
               "<font color='#786E45'><i>Keep up the great work!</i></font>")
           .arg(total)
           .arg(completed)
@@ -646,4 +652,14 @@ void MainWindow::autoCompleteTasks() {
   if (!query.exec()) {
     qDebug() << "Auto-complete tasks error:" << query.lastError().text();
   }
+}
+
+void MainWindow::on_button3_clicked() {
+    ui->Header->hide();
+    m_clientManager->show();
+}
+
+void MainWindow::on_button4_clicked() {
+    m_clientManager->hide();
+    ui->Header->show();
 }

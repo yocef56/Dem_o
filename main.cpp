@@ -1,7 +1,9 @@
 #include "connection.h"
 #include "mainwindow.h"
+#include "logindialog.h"
 #include <QApplication>
 #include <QMessageBox>
+#include <QDialog>
 
 int main(int argc, char *argv[]) {
   QApplication a(argc, argv);
@@ -13,6 +15,12 @@ int main(int argc, char *argv[]) {
   MainWindow w;
   if (test) {
     w.show();
+
+    LoginDialog loginDlg(&w);
+    if (loginDlg.exec() != QDialog::Accepted) {
+        return 0;
+    }
+
     QMessageBox::information(nullptr, QObject::tr("Database is open"),
                              QObject::tr("Connection successful.\n"
                                          "Click Cancel to exit."),

@@ -14,6 +14,7 @@
 
 class QSqlTableModel;
 class QTableView;
+class ClientManager;
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -59,9 +60,12 @@ private slots:
 
   void on_pushButton_5_clicked();
   void on_pushButton_6_clicked();
+  void on_button3_clicked();
+  void on_button4_clicked();
 
 private:
   Ui::MainWindow *ui;
+  ClientManager *m_clientManager;
   QSqlTableModel *taskModel;
   QTableView *tableView;
   void sortByName(bool ascending);

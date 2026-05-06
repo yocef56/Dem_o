@@ -1,4 +1,4 @@
-QT       += core gui sql
+QT       += core gui sql network charts printsupport
 
 greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
 
@@ -12,18 +12,32 @@ SOURCES += \
     connection.cpp \
     main.cpp \
     mainwindow.cpp \
-    addtaskdialog.cpp
+    addtaskdialog.cpp \
+    clientmanager.cpp \
+    clientstatsdialog.cpp \
+    globalhistorydialog.cpp \
+    logindialog.cpp
 
 HEADERS += \
     connection.h \
     mainwindow.h \
-    addtaskdialog.h
+    addtaskdialog.h \
+    clientmanager.h \
+    clientstatsdialog.h \
+    globalhistorydialog.h \
+    logindialog.h
 
 FORMS += \
     mainwindow.ui \
-    addtaskdialog.ui
+    addtaskdialog.ui \
+    clientmanager.ui \
+    clientstatsdialog.ui \
+    globalhistorydialog.ui
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin
 else: unix:!android: target.path = /opt/$${TARGET}/bin
 !isEmpty(target.path): INSTALLS += target
+
+RESOURCES += \
+    resources.qrc

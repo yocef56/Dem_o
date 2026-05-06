@@ -410,7 +410,7 @@ public:
 "li.unchecked::marker { content: \"\\2610\"; }\n"
 "li.checked::marker { content: \"\\2612\"; }\n"
 "</style></head><body style=\" font-family:'Segoe UI'; font-size:9pt; font-weight:400; font-style:normal;\">\n"
-"<p align=\"center\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:20pt; color:#625838;\">Smart Carpentry Workshop Management</span></p></body></html>", nullptr));
+"<p align=\"center\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:20pt; color:#625838;\">Smart Carpentry Workshop Management \360\237\224\250</span></p></body></html>", nullptr));
         searchLineEdit->setPlaceholderText(QCoreApplication::translate("MainWindow", "Search tasks...", nullptr));
         pushButton_5->setText(QCoreApplication::translate("MainWindow", " PDF", nullptr));
         pushButton_6->setText(QCoreApplication::translate("MainWindow", "History", nullptr));

@@ -1,0 +1,16 @@
+release/connection.o
+release/main.o
+release/mainwindow.o
+release/addtaskdialog.o
+release/clientmanager.o
+release/clientstatsdialog.o
+release/globalhistorydialog.o
+release/logindialog.o
+release/qrc_resources.o
+release/moc_connection.o
+release/moc_mainwindow.o
+release/moc_addtaskdialog.o
+release/moc_clientmanager.o
+release/moc_clientstatsdialog.o
+release/moc_globalhistorydialog.o
+release/moc_logindialog.o

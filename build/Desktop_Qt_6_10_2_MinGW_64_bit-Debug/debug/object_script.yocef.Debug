@@ -1,0 +1,16 @@
+debug/connection.o
+debug/main.o
+debug/mainwindow.o
+debug/addtaskdialog.o
+debug/clientmanager.o
+debug/clientstatsdialog.o
+debug/globalhistorydialog.o
+debug/logindialog.o
+debug/qrc_resources.o
+debug/moc_connection.o
+debug/moc_mainwindow.o
+debug/moc_addtaskdialog.o
+debug/moc_clientmanager.o
+debug/moc_clientstatsdialog.o
+debug/moc_globalhistorydialog.o
+debug/moc_logindialog.o
